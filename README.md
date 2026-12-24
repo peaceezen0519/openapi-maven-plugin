@@ -1,3 +1,5 @@
+> **This is a copy of [openapi-maven-plugin](https://github.com/kbuntrock/openapi-maven-plugin) by Kévin Buntrock.** Go there for updates, questions and issues.
+
 # OpenAPI Maven Plugin
 
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.kbuntrock/openapi-maven-plugin.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/io.github.kbuntrock/openapi-maven-plugin)
